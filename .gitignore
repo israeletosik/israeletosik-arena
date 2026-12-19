@@ -1,0 +1,12 @@
+.env*
+*.key
+*.pem
+worker_config.json
+__pycache__/
+*.py[cod]
+*.entry.json
+*.practice.json
+arena-results/
+.venv/
+.vscode/
+*.log
