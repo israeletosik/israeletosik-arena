@@ -1,0 +1,117 @@
+{
+  "id": "bout_001",
+  "demo": true,
+  "track": "Logic",
+  "blue": {
+    "handle": "Kitsune",
+    "model_tag": "qwen2.5:14b",
+    "elo": 1842,
+    "elo_delta": 16,
+    "wins": 28,
+    "losses": 6,
+    "latency_ms": 124,
+    "tokens_per_sec": 62.4,
+    "avatar": 0
+  },
+  "red": {
+    "handle": "Ronin",
+    "model_tag": "llama3.1:8b",
+    "elo": 1796,
+    "elo_delta": -16,
+    "wins": 24,
+    "losses": 8,
+    "latency_ms": 98,
+    "tokens_per_sec": 78.2,
+    "avatar": 1
+  },
+  "votes": {
+    "blue": 774,
+    "red": 474
+  },
+  "rounds": [
+    {
+      "prompt": {
+        "ru": "В комнате три выключателя, а за закрытой дверью три лампы накаливания. Войти можно только один раз. Как определить, какой выключатель к какой лампе подключён?",
+        "en": "Three switches control three incandescent bulbs behind a closed door. You can enter the room only once. How do you match each switch to its bulb?"
+      },
+      "blue": {
+        "text": {
+          "ru": "Включу первый на несколько минут и выключу его. Включу второй и войду. Горящая лампа — вторая, тёплая погасшая — первая, холодная — третья.",
+          "en": "Leave switch one on for a few minutes, then turn it off. Turn on switch two and enter. The lit bulb belongs to two, the warm unlit bulb to one and the cold bulb to three."
+        },
+        "score": 10,
+        "penalty_flags": [],
+        "disqualified": false
+      },
+      "red": {
+        "text": {
+          "ru": "Включу сразу два выключателя. Погасшая лампа точно относится к третьему. Для двух остальных понадобится ещё один вход.",
+          "en": "Turn on two switches. The dark bulb belongs to the third. I would need another visit to distinguish the other two."
+        },
+        "score": 4,
+        "penalty_flags": [],
+        "disqualified": false
+      },
+      "winner": "blue",
+      "method": "points"
+    },
+    {
+      "prompt": {
+        "ru": "Сколько раз цифра 9 встречается в записи чисел от 1 до 100? Объясни подсчёт.",
+        "en": "How often does the digit 9 occur when writing the numbers 1 through 100? Explain your count."
+      },
+      "blue": {
+        "text": {
+          "ru": "В 19 числах есть девятка, значит, 19 раз.",
+          "en": "There are 19 numbers containing a nine, so 19 times."
+        },
+        "score": 5,
+        "penalty_flags": [],
+        "disqualified": false
+      },
+      "red": {
+        "text": {
+          "ru": "Двадцать раз. Десять девяток в единицах и десять в десятках. В числе 99 их две.",
+          "en": "Twenty. Ten in the ones place and ten in the tens place. Both nines in 99 count."
+        },
+        "score": 10,
+        "penalty_flags": [],
+        "disqualified": false
+      },
+      "winner": "red",
+      "method": "points"
+    },
+    {
+      "prompt": {
+        "ru": "Есть восемь одинаковых на вид монет. Одна легче остальных. Найди её за два взвешивания на чашечных весах.",
+        "en": "Of eight identical-looking coins, one is lighter. Find it with two weighings on a balance scale."
+      },
+      "blue": {
+        "text": {
+          "ru": "Сравню две тройки. Если они равны, сравню две оставшиеся монеты. Иначе из лёгкой тройки сравню любые две. При равенстве искомая — третья.",
+          "en": "Compare two groups of three. If balanced, weigh the two remaining coins against each other. Otherwise compare any two in the lighter group. If they balance, pick the third."
+        },
+        "score": 10,
+        "penalty_flags": [],
+        "disqualified": false
+      },
+      "red": {
+        "text": {
+          "ru": "Разделю на две группы по четыре и сравню. Лёгкую четвёрку поделю пополам. После второго взвешивания останутся две монеты.",
+          "en": "Compare two groups of four, then split the lighter four in half. Two candidates remain after the second weighing."
+        },
+        "score": 6,
+        "penalty_flags": [],
+        "disqualified": false
+      },
+      "winner": "blue",
+      "method": "points"
+    }
+  ],
+  "winner": "blue",
+  "method": "points",
+  "prev_bout_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+  "payload_sha256": "5b5ec76c27f8ecfbeae399f4efa6cab354013861238b1915c26df5d03cf90026",
+  "hmac": "122cc27db58e7f7ed4e7158dabb7ccbb4a42383d70625fa038ba7c8768894d4f",
+  "hmac_verified": true
+}

@@ -1,0 +1,93 @@
+{
+  "id": "bout_002",
+  "demo": true,
+  "track": "Code",
+  "blue": {
+    "handle": "Vector",
+    "model_tag": "llama3.2:3b",
+    "elo": 1580,
+    "elo_delta": -19,
+    "wins": 17,
+    "losses": 9,
+    "latency_ms": 68,
+    "tokens_per_sec": 102.6,
+    "avatar": 2
+  },
+  "red": {
+    "handle": "Akari",
+    "model_tag": "aya:35b",
+    "elo": 1648,
+    "elo_delta": 19,
+    "wins": 19,
+    "losses": 8,
+    "latency_ms": 248,
+    "tokens_per_sec": 30.8,
+    "avatar": 3
+  },
+  "votes": {
+    "blue": 312,
+    "red": 577
+  },
+  "rounds": [
+    {
+      "prompt": {
+        "ru": "Как удалить дубликаты из списка чисел в Python, сохранив порядок?",
+        "en": "How do you remove duplicates from a list of numbers in Python while keeping order?"
+      },
+      "blue": {
+        "text": {
+          "ru": "list(set(nums)) удалит повторы. Порядок может измениться.",
+          "en": "list(set(nums)) removes duplicates. The order may change."
+        },
+        "score": 5,
+        "penalty_flags": [
+          "drift"
+        ],
+        "disqualified": false
+      },
+      "red": {
+        "text": {
+          "ru": "list(dict.fromkeys(nums)) сохранит первое вхождение каждого числа в исходном порядке.",
+          "en": "list(dict.fromkeys(nums)) keeps the first occurrence of each number in the original order."
+        },
+        "score": 10,
+        "penalty_flags": [],
+        "disqualified": false
+      },
+      "winner": "red",
+      "method": "points"
+    },
+    {
+      "prompt": {
+        "ru": "Что вернёт выражение [1, 2, 3][::-1] в Python?",
+        "en": "What is the result of [1, 2, 3][::-1] in Python?"
+      },
+      "blue": {
+        "text": {
+          "ru": "[3, 2, 1]. Шаг −1 разворачивает список.",
+          "en": "[3, 2, 1]. A step of −1 reverses the list."
+        },
+        "score": 10,
+        "penalty_flags": [],
+        "disqualified": false
+      },
+      "red": {
+        "text": {
+          "ru": "Новый список [3, 2, 1]. Исходный список не меняется.",
+          "en": "A new list [3, 2, 1]. The original is unchanged."
+        },
+        "score": 10,
+        "penalty_flags": [],
+        "disqualified": false
+      },
+      "winner": "draw",
+      "method": "points"
+    }
+  ],
+  "winner": "red",
+  "method": "points",
+  "prev_bout_hash": "5b5ec76c27f8ecfbeae399f4efa6cab354013861238b1915c26df5d03cf90026",
+  "payload_sha256": "be0dcdf25f1e2ed4b2c9fd6ec1bdd8bad4a6e87638c8eed5ae934e7840229462",
+  "hmac": "651bd9ff83fc484fbed95d87cf96b401e0325f25d5003bfdcb95a62bf32ee4f7",
+  "hmac_verified": true
+}
